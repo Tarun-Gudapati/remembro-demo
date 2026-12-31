@@ -1,6 +1,6 @@
 /* Remembro service worker. Built by vite.config.ts: the version and file list are filled in at build time. */
-const CACHE = 'remembro-f77627091303'
-const FILES = ["./","./assets/index-BD3rse1X.js","./assets/index-CD75xG55.css","./assets/plus-jakarta-sans-extra-wght-normal-D8krLrL-.woff2","./assets/plus-jakarta-sans-latin-ext-wght-normal-lDTdmkD6.woff2","./assets/plus-jakarta-sans-latin-wght-normal-Bt7XTwU7.woff2","./assets/plus-jakarta-sans-vietnamese-wght-normal-DitgXHDQ.woff2","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon.svg","./icons/maskable-512.png","./index.html","./manifest.webmanifest"]
+const CACHE = 'remembro-e1ec48b71fab'
+const FILES = ["./","./assets/index-CAZfqJHE.js","./assets/index-DRN-Sqtm.css","./assets/PlaceMap-CUX3nvnC.js","./assets/PlaceMap-vh-t_kPv.css","./assets/plus-jakarta-sans-extra-wght-normal-D8krLrL-.woff2","./assets/plus-jakarta-sans-latin-ext-wght-normal-lDTdmkD6.woff2","./assets/plus-jakarta-sans-latin-wght-normal-Bt7XTwU7.woff2","./assets/plus-jakarta-sans-vietnamese-wght-normal-DitgXHDQ.woff2","./icons/apple-touch-icon.png","./icons/icon-192.png","./icons/icon-512.png","./icons/icon.svg","./icons/maskable-512.png","./index.html","./manifest.webmanifest"]
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()))
